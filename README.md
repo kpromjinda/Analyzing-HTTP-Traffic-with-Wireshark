@@ -12,3 +12,8 @@ Based on [Wireshark Projects for Beginners – Project 1](https://github.com/0xr
 
 ## What I did
 
+## 1. Capture HTTP Traffic
+Select the network interface, Start Capture, Enter http://httpforever.com, and stopped the capture.
+![image/01_capture.jpeg]
+
+

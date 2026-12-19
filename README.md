@@ -42,7 +42,7 @@ Used Follow → HTTP Stream to read the full conversation as plain text. The ful
 ![image](05-stream.png)
 
 ## What I found
-| Question | Answer |
+| | |
 |---|---|
 | Server IP address | 172.67.132.115 (Cloudflare) |
 | Status code of first request | 200 OK |

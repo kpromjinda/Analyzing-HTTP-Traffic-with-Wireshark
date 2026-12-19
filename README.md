@@ -41,5 +41,17 @@ Used Follow → HTTP Stream to read the full conversation as plain text. The ful
 
 ![image](05-stream.png)
 
+## What I found
+| Question | Answer |
+|---|---|
+| Server IP address | 172.67.132.115 (Cloudflare) |
+| Status code of first request | 200 OK |
+| My User-Agent | Safari 26.5.2 on macOS |
+| HTTP requests for one page load | 1 (`GET /`) |
+| Server response time | ~251 ms |
+| Page size | 3,737 bytes gzip-compressed, 11,513 bytes uncompressed |
+ 
+## What I learned
+
 
 

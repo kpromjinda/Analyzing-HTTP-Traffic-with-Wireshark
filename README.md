@@ -18,5 +18,11 @@ Select the network interface, Start Capture, Enter http://httpforever.com, and s
 ![image](01_capture.jpeg)
 
 
+## 2. Filter HTTP Traffic
+Applied the display filter http to hide everything except HTTP packets.
+
+![image](02_filter.jpeg)
+
+
 
 

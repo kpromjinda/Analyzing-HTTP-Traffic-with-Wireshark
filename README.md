@@ -36,6 +36,10 @@ Followed the [Response in frame] link to the server's reply and checked the stat
 ![image](04_response.png)
 
 
+## 5. 
+Used Follow → HTTP Stream to read the full conversation as plain text. The full request (red) and response (blue) are readable
+
+![image](05-stream.png)
 
 
 

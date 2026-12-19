@@ -30,5 +30,12 @@ Expand the "Hypertext Transfer Protocol" section and look at the requested URL, 
 ![image](03_request.png)
 
 
+## 4. Analyze HTTP Responses
+Followed the [Response in frame] link to the server's reply and checked the status code, Server, Content-Type and Content-Length headers
+
+![image](04_response.png)
+
+
+
 
 

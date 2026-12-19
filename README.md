@@ -24,5 +24,11 @@ Applied the display filter http to hide everything except HTTP packets.
 ![image](02_filter.png)
 
 
+## 3. Analyze HTTP Requests
+Expand the "Hypertext Transfer Protocol" section to see detailed information about the request, such as the requested URL, headers, and parameters.
+
+![image](03_request.png)
+
+
 
 

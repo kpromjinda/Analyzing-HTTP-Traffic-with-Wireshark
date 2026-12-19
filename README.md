@@ -52,7 +52,7 @@ Used Follow → HTTP Stream to read the full conversation as plain text. The ful
 | Page size | 3,737 bytes gzip-compressed, 11,513 bytes uncompressed |
  
 ## What I learned
--HTTP sends everything in plain text: headers, page content, and any form data (like passwords) can be read by anyone on the network path.
+- HTTP sends everything in plain text: headers, page content, and any form data (like passwords) can be read by anyone on the network path.
 - Display filters are the fastest way to find what matters in a busy capture.
 - A real capture is noisy: most of the packets were not related background traffic, so filtering is really matters.
 

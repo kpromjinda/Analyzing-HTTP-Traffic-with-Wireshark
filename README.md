@@ -15,7 +15,7 @@ Based on [Wireshark Projects for Beginners – Project 1](https://github.com/0xr
 ### 1. Captured traffic
 Selected my active network interface, started a capture, loaded `http://httpforever.com`, and stopped the capture.
 
-![Capture](screenshots/01-capture.png)
+![Capture](screenshots/01_capture.png)
 
 ### 2. Filtered for HTTP
 Applied the display filter `http` to hide everything except HTTP packets.
@@ -28,22 +28,22 @@ Other filters I used:
 | `http.response.code == 200` | Successful responses only |
 | `http.host contains "httpforever"` | One site only |
 
-![Filter](screenshots/02-filter.png)
+![Filter](screenshots/02_filter.png)
 
 ### 3. Analyzed an HTTP GET request
 Expanded the Hypertext Transfer Protocol layer and looked at the Host, User-Agent, Accept headers and Request URI.
 
-![Request](screenshots/03-request.png)
+![Request](screenshots/03_request.png)
 
 ### 4. Analyzed the HTTP response
 Followed the `[Response in frame]` link to the server's reply and checked the status code, Server, Content-Type and Content-Length headers.
 
-![Response](screenshots/04-response.png)
+![Response](screenshots/04_response.png)
 
 ### 5. Followed the HTTP stream
 Used **Follow → HTTP Stream** to read the full conversation as plain text. The full request (red) and response (blue) are readable, including the HTML page itself. With HTTPS, this window would show only encrypted data.
 
-![Stream](screenshots/05-stream.png)
+![Stream](screenshots/05_stream.png)
 
 ## Findings
 

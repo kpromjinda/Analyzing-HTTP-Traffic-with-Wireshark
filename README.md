@@ -15,31 +15,31 @@ Based on [Wireshark Projects for Beginners – Project 1](https://github.com/0xr
 ## 1. Capture HTTP Traffic
 Select the network interface, Start Capture, Enter http://httpforever.com, and stopped the capture.
 
-![image](01_capture.jpeg)
+![image](screenshots/01_capture.jpeg)
 
 
 ## 2. Filter HTTP Traffic
 Applied the display filter http to hide everything except HTTP packets.
 
-![image](02_filter.png)
+![image](screenshots/02_filter.png)
 
 
 ## 3. Analyze HTTP Requests
 Expand the "Hypertext Transfer Protocol" section and look at the requested URL, headers, and parameters.
 
-![image](03_request.png)
+![image](screenshots/03_request.png)
 
 
 ## 4. Analyze HTTP Responses
 Followed the [Response in frame] link to the server's reply and checked the status code, Server, Content-Type and Content-Length headers
 
-![image](04_response.png)
+![image](screenshots/04_response.png)
 
 
 ## 5. 
 Used Follow → HTTP Stream to read the full conversation as plain text. The full request (red) and response (blue) are readable
 
-![image](05-stream.png)
+![image](screenshots/05-stream.png)
 
 ## What I found
 |||
